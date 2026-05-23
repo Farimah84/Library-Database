@@ -99,7 +99,7 @@ WHERE BookID IN (
     HAVING COUNT(*) > (SELECT AVG(BookCount) FROM (SELECT COUNT(*) AS BookCount FROM Loans GROUP BY BookID))
 );
 
--- 24. Column Functions / Aggregate)
+-- 24. Column Functions / Aggregate
 
 SELECT 
     COUNT(*) AS TotalBooks,
