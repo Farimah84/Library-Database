@@ -15,6 +15,7 @@ AND A1.BookID < A2.BookID;
 
 -- 15. Assignment Operator (Create Table As Select)
 
+DROP TABLE IF EXISTS AvailableBooksSummary;
 CREATE TABLE AvailableBooksSummary AS
 SELECT Title, AvailableCopies
 FROM Books
@@ -206,6 +207,7 @@ HAVING COUNT(DISTINCT B.BookID) = (
 
 -- 27. VIEW
 
+DROP VIEW IF EXISTS BookAuthor;
 CREATE VIEW BookAuthor AS
 SELECT 
     Books.Title, 
