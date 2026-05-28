@@ -82,10 +82,8 @@ The script contains 13 queries demonstrating essential SQL concepts:
 The script also includes SELECT statements after the DELETE and UPDATE operations to show the results.
 
 ## Notes
-- This project was developed individually as part of a university database course.
-- The database uses SQLite, so it requires no separate database server – everything is contained in a single file.
-- The Status field in Loans can be 'Borrowed', 'Returned', or 'Overdue'.
-- The script includes two data modification statements (DELETE and UPDATE) with result verification queries.
+- The main project was developed on DBeaver with SQLite.
+- This project includes the complete form with more queries developed on MySQL Workbench.
 
 ## License
 This project is open source and available under the MIT License. Feel free to use it for learning or teaching purposes.
