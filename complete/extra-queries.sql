@@ -128,3 +128,15 @@ JOIN Books B ON L.BookID = B.BookID
 WHERE B.Category = 'Political'
 GROUP BY M.MemberID, M.FirstName, M.LastName
 HAVING COUNT(DISTINCT B.BookID) = (SELECT COUNT(*) FROM Books WHERE Category = 'Political');
+
+-- 27. VIEW
+
+CREATE VIEW BookAuthor AS
+SELECT Books.Title, Authors.FirstName, Authors.LastName
+FROM Books, Authors
+WHERE Books.AuthorID = Authors.AuthorID;
+
+-- 28. INDEX
+
+CREATE INDEX idx_email ON Members(Email);
+CREATE INDEX idx_title ON Books(Title);
