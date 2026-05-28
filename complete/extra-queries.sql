@@ -41,6 +41,7 @@ WHERE MemberID IN (
 
 -- 18. Outer Join
 
+-- Left Join
 SELECT 
     Books.Title,
     Loans.LoanID,
@@ -48,6 +49,37 @@ SELECT
     Loans.Status
 FROM Books
 LEFT JOIN Loans 
+ON Books.BookID = Loans.BookID;
+
+-- RIGHT JOIN
+SELECT 
+    Books.Title,
+    Loans.LoanID,
+    Loans.LoanDate,
+    Loans.Status
+FROM Books
+RIGHT JOIN Loans
+ON Books.BookID = Loans.BookID;
+
+-- FULL OUTER JOIN (MySQL Alternative)
+SELECT 
+    Books.Title,
+    Loans.LoanID,
+    Loans.LoanDate,
+    Loans.Status
+FROM Books
+LEFT JOIN Loans
+ON Books.BookID = Loans.BookID
+
+UNION
+
+SELECT 
+    Books.Title,
+    Loans.LoanID,
+    Loans.LoanDate,
+    Loans.Status
+FROM Books
+RIGHT JOIN Loans
 ON Books.BookID = Loans.BookID;
 
 -- 19. Rename Columns
