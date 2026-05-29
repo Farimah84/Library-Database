@@ -82,8 +82,9 @@ The script contains 13 queries demonstrating essential SQL concepts:
 The script also includes SELECT statements after the DELETE and UPDATE operations to show the results.
 
 ## Notes
-- The main project was developed on DBeaver with SQLite.
-- This project includes the complete form with more queries developed on MySQL Workbench.
+- The main project was developed using SQLite.
+- This project includes the complete version with additional queries developed using MySQL.
+- All code was developed in the DBeaver program.
 
 ## License
 This project is open source and available under the MIT License. Feel free to use it for learning or teaching purposes.
