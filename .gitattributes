@@ -1,2 +1,0 @@
-*.sql linguist-language=SQLite text
-*.sql linguist-language=TSQL text
